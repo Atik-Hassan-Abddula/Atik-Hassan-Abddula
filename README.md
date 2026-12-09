@@ -1,4 +1,4 @@
-# ⚡ ATIK HASAN — FULL STACK WEB DEVELOPER
+# ⚡ ATIK HASAN — MERN STACK WEB DEVELOPER
 
 <!-- ===================== NEON CYBER HERO ===================== -->
 
