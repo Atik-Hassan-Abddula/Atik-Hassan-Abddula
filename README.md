@@ -264,44 +264,6 @@ A platform for listing tuition opportunities with details such as subject, class
 
 ---
 
-<!-- =============== GITHUB CONTROL ROOM =============== -->
-
-<h2 align="center">⚡ GITHUB CONTROL ROOM</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DEVELOPER_ACTIVITY-00D4FF?style=for-the-badge&logo=github&logoColor=black" />
-
-<br/><br/>
-
-<!-- MAIN STATS -->
-
-<img src="https://github-readme-stats.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github" width="65%" />
-
-<br/><br/>
-
-<!-- SECONDARY STATS -->
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Atik-Hassan-Abddula&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" />
-</td>
-<td align="center" width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" width="100%" />
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://img.shields.io/badge/KEEP_CODING-00D4FF?style=flat-square&logo=github&logoColor=black" />
-<img src="https://img.shields.io/badge/KEEP_BUILDING-090979?style=flat-square&logo=vercel&logoColor=white" />
-
-</div>
-
-<!-- =============== END CONTROL ROOM =============== -->
-
 
 
 
