@@ -200,123 +200,54 @@ Implementing secure authentication systems with Better Auth.
 ---
 
 
+
 <!-- ================= FEATURED PROJECTS ================= -->
 
-<h2 align="center">💼 Featured Projects</h2>
-
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 <p align="center">
-  A selection of projects I've built using modern web technologies.
+  <img src="https://img.shields.io/badge/MY%20RECENT-WORK-00D9FF?style=for-the-badge&labelColor=101827" />
 </p>
 
 <br/>
 
+<!-- ================= PROJECT 01: BAZARDOR ================= -->
+
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="100%">
 
-<h3 align="center">🛒 BazarDor</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-01-00D4FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-LIVE-2EA44F?style=for-the-badge" />
-</p>
+<h3 align="center">01. 🛒 BazarDor</h3>
 
 <p align="center">
-  <strong>Online Market Price Tracking</strong>
-</p>
-
-<p>
-  A platform to track product prices, compare current and previous market prices, and explore price changes.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <b>Online Market Price Tracking Platform</b>
 </p>
 
 <p align="center">
   <a href="https://bazar-dor-five-neon.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">📚 BookNook</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-02-00D4FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-LIVE-2EA44F?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <strong>Online Library Management</strong>
-</p>
-
-<p>
-  An online library platform where users can explore books, borrow books for selected periods, and manage borrowed books.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</p>
-
-<p align="center">
-  <a href="https://book-libary-client.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://placehold.co/1200x600/101827/00D9FF?text=BazarDor+Project+Screenshot" width="100%" alt="BazarDor Screenshot"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Atik-Hassan-Abddula/book-libary-client">
-    <img src="https://img.shields.io/badge/CLIENT_REPO-181717?style=for-the-badge&logo=github&logoColor=white" />
+  Track product prices, compare previous prices, and explore market price changes.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
+
+<p align="center">
+  <a href="https://bazar-dor-five-neon.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge&labelColor=101827"/>
   </a>
-  <a href="https://github.com/Atik-Hassan-Abddula/book-libary-server">
-    <img src="https://img.shields.io/badge/SERVER_REPO-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-<h3 align="center">🎓 Tuition Listing Platform</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-03-00D4FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-LIVE-2EA44F?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <strong>Online Tuition Discovery & Listing Platform</strong>
-</p>
-
-<p align="center">
-  A platform for exploring and listing tuition opportunities with details such as subject, class, location, schedule, and fee.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</p>
-
-<p align="center">
-  <a href="https://mentor-teal-nine.vercel.app/tuitions">
-    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
+  &nbsp;
+  <a href="#bazardor-details">
+    <img src="https://img.shields.io/badge/📖_DETAILS-007BFF?style=for-the-badge&labelColor=101827"/>
   </a>
 </p>
 
@@ -326,15 +257,146 @@ Implementing secure authentication systems with Better Auth.
 
 <br/>
 
-<div align="center">
+<!-- ================= PROJECT 02: BOOKNOOK ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020024,100:00D4FF&height=2&section=header" width="80%" />
+<table width="100%">
+<tr>
+<td width="100%">
 
-<strong>✨ Building Projects • Solving Problems • Learning Every Day</strong>
+<h3 align="center">02. 📚 BookNook</h3>
 
-</div>
+<p align="center">
+  <b>Online Library Management Platform</b>
+</p>
+
+<p align="center">
+  <a href="https://book-libary-client.vercel.app/">
+    <img src="https://placehold.co/1200x600/101827/00D9FF?text=BookNook+Project+Screenshot" width="100%" alt="BookNook Screenshot"/>
+  </a>
+</p>
+
+<p align="center">
+  Explore books, borrow books for selected periods, manage borrowed books, and return them.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
+
+<p align="center">
+  <a href="https://book-libary-client.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge&labelColor=101827"/>
+  </a>
+  &nbsp;
+  <a href="#booknook-details">
+    <img src="https://img.shields.io/badge/📖_DETAILS-007BFF?style=for-the-badge&labelColor=101827"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Atik-Hassan-Abddula/book-libary-client">
+    <img src="https://img.shields.io/badge/CLIENT_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Atik-Hassan-Abddula/book-libary-server">
+    <img src="https://img.shields.io/badge/SERVER_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ================= PROJECT 03: TUITION PLATFORM ================= -->
+
+<table width="100%">
+<tr>
+<td width="100%">
+
+<h3 align="center">03. 🎓 Tuition Platform</h3>
+
+<p align="center">
+  <b>Online Tuition Listing Application</b>
+</p>
+
+<p align="center">
+  <a href="https://mentor-teal-nine.vercel.app/tuitions">
+    <img src="https://placehold.co/1200x600/101827/00D9FF?text=Tuition+Platform+Screenshot" width="100%" alt="Tuition Platform Screenshot"/>
+  </a>
+</p>
+
+<p align="center">
+  Discover tuition opportunities and explore tutoring listings with relevant details.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+</p>
+
+<p align="center">
+  <a href="https://mentor-teal-nine.vercel.app/tuitions">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge&labelColor=101827"/>
+  </a>
+  &nbsp;
+  <a href="#tuition-platform-details">
+    <img src="https://img.shields.io/badge/📖_DETAILS-007BFF?style=for-the-badge&labelColor=101827"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ================= PROJECT DETAILS ================= -->
+
+<h2 align="center">📌 PROJECT DETAILS</h2>
+
+<h3 id="bazardor-details">🛒 BazarDor</h3>
+
+- Online market price tracking platform.
+- View current and previous product prices.
+- Explore price increases and decreases.
+- Track weekly and monthly price changes.
+
+**Live Website:** https://bazar-dor-five-neon.vercel.app/
+
+---
+
+<h3 id="booknook-details">📚 BookNook</h3>
+
+- Explore and browse available books.
+- Borrow books for selected periods.
+- Manage borrowed books.
+- Return borrowed books.
+
+**Client Repository:** https://github.com/Atik-Hassan-Abddula/book-libary-client
+
+**Server Repository:** https://github.com/Atik-Hassan-Abddula/book-libary-server
+
+**Live Website:** https://book-libary-client.vercel.app/
+
+---
+
+<h3 id="tuition-platform-details">🎓 Tuition Platform</h3>
+
+- Explore available tuition listings.
+- View tuition information and requirements.
+- Discover online and location-based tuition opportunities.
+
+**Live Website:** https://mentor-teal-nine.vercel.app/tuitions
 
 <!-- ================= END FEATURED PROJECTS ================= -->
+
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
