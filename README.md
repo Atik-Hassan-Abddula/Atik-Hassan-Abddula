@@ -40,7 +40,7 @@
 
 </div>
 
-👋 Hello! I'm **Atik Hasan**, a passionate **MERN Stack Web Developer** from Bangladesh.
+👋 Hello! I'm **Atik Hassan**, a passionate **MERN Stack Web Developer** from Bangladesh.
 
 - 💻 Passionate about Full-Stack Web Development.
 - 🚀 Building modern and responsive web applications.
