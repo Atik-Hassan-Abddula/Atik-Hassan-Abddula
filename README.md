@@ -1,298 +1,291 @@
-# ⚡ ATIK HASAN — MERN STACK WEB DEVELOPER
+# ⚡ ATIK HASAN — MERN STACK & FULL STACK WEB DEVELOPER
 
-<!-- ===================== NEON CYBER HERO ===================== -->
+\<!-- ===================== NEON CYBER HERO ===================== -->
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,25:0c4a6e,55:0891b2,80:06b6d4,100:22d3ee&text=ATIK%20HASAN&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=19&descColor=ffffff&descAlignY=57&animation=fadeIn" width="100%" alt="Atik Hasan Full Stack Developer Banner" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,25:0c4a6e,55:0891b2,80:06b6d4,100:22d3ee&text=ATIK%20HASAN&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=MERN%20STACK%20%7C%20FULL%20STACK%20WEB%20DEVELOPER&descSize=17&descColor=ffffff&descAlignY=57&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=250\&color=0:020617,25:0c4a6e,55:0891b2,80:06b6d4,100:22d3ee\&text=ATIK%20HASAN\&fontSize=60\&fontColor=ffffff\&fontAlignY=36\&desc=MERN%20STACK%20%7C%20FULL%20STACK%20WEB%20DEVELOPER\&descSize=17\&descColor=ffffff\&descAlignY=57\&animation=fadeIn)" width="100%" alt="Atik Hasan Banner" />
+\</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=22D3EE&center=true&vCenter=true&width=850&height=100&lines=Hi%2C+I'm+Atik+Hasan+%F0%9F%91%8B;Full+Stack+Web+Developer+%F0%9F%92%BB;Frontend+%7C+Backend+%7C+Database;React+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Real+Projects+%E2%9A%A1;Always+Learning.+Always+Building.+%F0%9F%9A%80" alt="Full Stack Web Developer Typing Animation" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=22D3EE&center=true&vCenter=true&width=850&height=100&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=22\&duration=2200\&pause=700\&color=22D3EE\&center=true\&vCenter=true\&width=850\&height=100\&lines=Hi%2C+I)'m+Atik+Hasan+%F0%9F%91%8B;MERN+Stack+Web+Developer+%F0%9F%92%BB;Full+Stack+Web+Development;MongoDB+%7C+Express.js+%7C+React+%7C+Node.js;Next.js+%7C+TypeScript+%7C+JavaScript;Turning+Ideas+Into+Real+Projects+%F0%9F%9A%80" alt="Typing Animation" />
 
-<br/>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Atik-Hassan-Abddula&label=PROFILE%20VISITORS&color=0891b2&style=for-the-badge" alt="Profile Visitors" />
+\<img src="[https://komarev.com/ghpvc/?username=Atik-Hassan-Abddula&label=PROFILE%20VISITORS&color=0891b2&style=for-the-badge](https://komarev.com/ghpvc/?username=Atik-Hassan-Abddula\&label=PROFILE%20VISITORS\&color=0891b2\&style=for-the-badge)" alt="Profile Visitors" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)"> \<img src="[https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=22d3ee](https://img.shields.io/badge/GitHub-020617?style=for-the-badge\&logo=github\&logoColor=22d3ee)" /> \</a> \<a href="[https://www.linkedin.com/in/atik-hassan-687022440/](https://www.linkedin.com/in/atik-hassan-687022440/)"> \<img src="[https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=22d3ee](https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge\&logo=linkedin\&logoColor=22d3ee)" /> \</a> \<a href="[https://atikhasan-portfolio.vercel.app/](https://atikhasan-portfolio.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee](https://img.shields.io/badge/Portfolio-020617?style=for-the-badge\&logo=vercel\&logoColor=22d3ee)" /> \</a>
 
-<a href="https://www.linkedin.com/in/atik-hassan-687022440/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" />
-</a>
-
-<a href="https://atikhasan-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio" />
-</a>
-
-</div>
+\</div>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
+\<!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
 
-```javascript
-const profile = {
-  name: "Atik Hasan",
-  location: "Dhaka, Bangladesh 🇧🇩",
-  title: "Backend & Full-Stack Developer | Problem Solver",
+Hi! I'm **Atik Hasan**, a passionate **MERN Stack & Full Stack Web Developer** from Dhaka, Bangladesh. 🇧🇩
 
-  skills: [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
-    "Express.js",
-    "Tailwind CSS",
-    "MongoDB",
-    "Git",
-    "GitHub"
-  ],
+I enjoy building modern, responsive, and interactive web applications using JavaScript technologies. I work with both frontend and backend development, focusing on creating functional applications with clean and maintainable code.
 
-  hardWorker: true,
-  quickLearner: true,
-  problemSolver: true,
-  teamPlayer: true,
-
-  mindset: "Learn. Build. Improve. Repeat."
-};
-```
-
-- 💻 I build responsive and interactive web experiences.
-- 🌐 I enjoy working across frontend, backend, and databases.
-- ⚛️ I work with modern JavaScript technologies, including React and Next.js.
-- 🧠 I continuously improve my problem-solving and development skills.
-- 🚀 My goal is to create practical applications that solve real-world problems.
-- 📚 I believe consistent practice is the key to becoming a better developer.
+- 💻 Focused on MERN Stack and Full Stack Web Development.
+- ⚛️ Building modern user interfaces with React and Next.js.
+- ⚙️ Developing backend applications and RESTful APIs with Node.js and Express.js.
+- 🗄️ Working with MongoDB for database management.
+- 🎨 Creating responsive interfaces using Tailwind CSS.
+- 🧠 Improving problem-solving, debugging, and development skills.
+- 🚀 Turning creative ideas into practical web applications.
 
 ### 🎯 My Mission
 
-> Turning ideas into reliable web applications through thoughtful design, clean code, and continuous learning.
+> To become a professional Full Stack Software Engineer by continuously learning, building real-world projects, and developing reliable web applications.
+
+### 💡 My Developer Philosophy
+
+**Learn. Build. Improve. Repeat.**
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+\<!-- ===================== TECH STACK ===================== -->
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+\<div align="center">
 
 ### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" alt="Frontend Technologies" />
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs)" alt="Frontend Technologies" />
 
-<br/><br/>
+\<br/>
+
+\<sub>HTML5 • CSS3 • JavaScript • TypeScript • React • Next.js\</sub>
+
+\<br/>\<br/>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies" />
+\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Backend Technologies" />
 
-<br/><br/>
+\<br/>
 
-### 🗄️ Database Technologies
+\<sub>Node.js • Express.js • REST API • Server-side Development\</sub>
 
-<img src="https://skillicons.dev/icons?i=mongodb" alt="Database Technologies" />
+\<br/>\<br/>
 
-<br/><br/>
+### 🗄️ Database & Data Management
 
-### 🎨 Styling & UI
+\<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" alt="Database Technologies" />
 
-<img src="https://skillicons.dev/icons?i=tailwind,bootstrap" alt="Styling Technologies" />
+\<br/>
 
-<br/><br/>
+\<sub>MongoDB • CRUD Operations • Database Management\</sub>
 
-### 🔧 Tools & Version Control
+\<br/>\<br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Developer Tools" />
+### 🎨 Styling & UI Frameworks
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=tailwind,bootstrap](https://skillicons.dev/icons?i=tailwind,bootstrap)" alt="Styling Technologies" />
 
----
+\<br/>
 
-<!-- ===================== FULL STACK WORKFLOW ===================== -->
+\<sub>Tailwind CSS • Bootstrap • Responsive Design\</sub>
 
-## 🔥 Full Stack Development Journey
+\<br/>\<br/>
 
-<div align="center">
+### 🔧 Tools & Development Environment
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h3>🎨 Frontend</h3>
-React<br/>
-Next.js<br/>
-TypeScript<br/>
-Responsive UI
-</td>
-<td align="center" width="33%">
-<h3>⚙️ Backend</h3>
-Node.js<br/>
-Express.js<br/>
-REST APIs<br/>
-Authentication
-</td>
-<td align="center" width="33%">
-<h3>🗄️ Database</h3>
-MongoDB<br/>
-CRUD Operations
-</td>
-</tr>
-</table>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm](https://skillicons.dev/icons?i=git,github,vscode,npm)" alt="Developer Tools" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Design+%E2%86%92+Develop+%E2%86%92+Test;Frontend+%E2%86%94+Backend+%E2%86%94+Database;Build+Projects+That+Solve+Real+Problems" alt="Full Stack Workflow Animation" />
+\<br/>
 
-</div>
+\<sub>Git • GitHub • VS Code • NPM\</sub>
+
+\</div>
 
 ---
 
-<!-- ===================== WHAT I DO ===================== -->
+\<!-- ===================== MERN STACK ===================== -->
+
+## 🔥 MERN Stack & Full Stack Development
+
+\<div align="center">
+
+\<table>
+\<tr>
+\<td align="center" width="25%">
+
+\<h3>🍃 MongoDB\</h3>
+
+\<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" width="55"/>
+
+\<br/>\<br/>
+
+NoSQL Database
+
+\</td>
+\<td align="center" width="25%">
+
+\<h3>⚙️ Express.js\</h3>
+
+\<img src="[https://skillicons.dev/icons?i=express](https://skillicons.dev/icons?i=express)" width="55"/>
+
+\<br/>\<br/>
+
+Backend Framework
+
+\</td>
+\<td align="center" width="25%">
+
+\<h3>⚛️ React\</h3>
+
+\<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="55"/>
+
+\<br/>\<br/>
+
+Frontend Library
+
+\</td>
+\<td align="center" width="25%">
+
+\<h3>🟢 Node.js\</h3>
+
+\<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" width="55"/>
+
+\<br/>\<br/>
+
+JavaScript Runtime
+
+\</td>
+\</tr>
+\</table>
+
+### 🚀 Full Stack Development Workflow
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Frontend+%E2%86%94+Backend+%E2%86%94+Database;MongoDB+%2B+Express.js+%2B+React+%2B+Node.js;Design+%E2%86%92+Develop+%E2%86%92+Test+%E2%86%92+Deploy;Building+Modern+Full+Stack+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Frontend+%E2%86%94+Backend+%E2%86%94+Database;MongoDB+%2B+Express.js+%2B+React+%2B+Node.js;Design+%E2%86%92+Develop+%E2%86%92+Test+%E2%86%92+Deploy;Building+Modern+Full+Stack+Applications)" alt="MERN Stack Workflow" />
+
+\</div>
+
+---
+
+\<!-- ===================== WHAT I DO ===================== -->
 
 ## 🚀 What I Do
 
-| Area | Focus |
-|:---|:---|
-| 💻 Frontend Development | Creating clean, accessible, responsive interfaces |
-| ⚙️ Backend Development | Building APIs and application logic |
-| 🗄️ Database Development | Storing, organizing, and retrieving application data |
-| 🔐 Authentication | Learning secure user authentication workflows |
-| 🧩 Problem Solving | Improving coding logic and debugging skills |
-| 🚀 Project Building | Turning ideas into practical web applications |
+| Area                      | Focus                                              |
+| :------------------------ | :------------------------------------------------- |
+| 🎨 Frontend Development   | Modern, responsive and interactive user interfaces |
+| ⚛️ React Development      | Component-based application development            |
+| ▲ Next.js Development     | Modern web applications using Next.js              |
+| ⚙️ Backend Development    | Server-side logic and RESTful API development      |
+| 🍃 MERN Stack Development | MongoDB, Express.js, React and Node.js             |
+| 🗄️ Database Development  | Data management and CRUD operations                |
+| 🔐 Authentication         | User authentication and authorization workflows    |
+| 🧩 Problem Solving        | Debugging and improving development logic          |
+| 🚀 Project Development    | Building practical real-world applications         |
 
 ---
 
-<!-- ===================== DEVELOPER MINDSET ===================== -->
+\<!-- ===================== DEVELOPER MINDSET ===================== -->
 
 ## 🧠 My Developer Mindset
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Write+Code+That+People+Can+Understand;Debug+With+Patience+%F0%9F%94%8D;Learn+From+Every+Mistake+%F0%9F%A7%A0;Build+First.+Optimize+Next.+%E2%9A%A1;Never+Stop+Learning+%F0%9F%9A%80" alt="Developer Mindset Animation" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Write+Clean+%26+Maintainable+Code;Debug+With+Patience+%F0%9F%94%8D;Learn+From+Every+Mistake+%F0%9F%A7%A0;Build+First.+Optimize+Next.+%E2%9A%A1;Never+Stop+Learning+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&duration=2500\&pause=800\&color=22D3EE\&center=true\&vCenter=true\&width=750\&lines=Write+Clean+%26+Maintainable+Code;Debug+With+Patience+%F0%9F%94%8D;Learn+From+Every+Mistake+%F0%9F%A7%A0;Build+First.+Optimize+Next.+%E2%9A%A1;Never+Stop+Learning+%F0%9F%9A%80)" alt="Developer Mindset Animation" />
 
-</div>
+\</div>
 
 - 🧩 Break complex problems into smaller tasks.
 - 🔍 Understand the problem before writing code.
-- 🧹 Prefer readable, maintainable code over unnecessary complexity.
+- 🧹 Focus on readable and maintainable code.
 - 🧪 Test features and learn from bugs.
-- 📈 Improve through real projects and consistent practice.
-- 🤝 Stay curious, open to feedback, and ready to learn.
+- 📈 Improve through real-world projects.
+- 🤝 Stay curious and open to feedback.
 
 ---
 
-<!-- ===================== CONNECT WITH ME ===================== -->
+\<!-- ===================== CONNECT WITH ME ===================== -->
 
 ## 🌐 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-020617?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub Profile" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)"> \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-020617?style=for-the-badge&logo=github&logoColor=22d3ee](https://img.shields.io/badge/GitHub-Visit%20Profile-020617?style=for-the-badge\&logo=github\&logoColor=22d3ee)" alt="GitHub" /> \</a>
 
-<a href="https://www.linkedin.com/in/atik-hassan-687022440/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-</a>
+\<a href="[https://www.linkedin.com/in/atik-hassan-687022440/](https://www.linkedin.com/in/atik-hassan-687022440/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /> \</a>
 
-<a href="https://portfolio-ten-black-86.vercel.app/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio Website" />
-</a>
+\<a href="[https://atikhasan-portfolio.vercel.app/](https://atikhasan-portfolio.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee](https://img.shields.io/badge/Portfolio-Visit%20Website-020617?style=for-the-badge\&logo=vercel\&logoColor=22d3ee)" alt="Portfolio" /> \</a>
 
-</div>
+\</div>
 
 ---
 
-<!-- ===================== GITHUB STATISTICS ===================== -->
+\<!-- ===================== GITHUB STATISTICS ===================== -->
 
-## 📊 GitHub Control Room
+## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<img src="https://github-stats-extended.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22d3ee&icon_color=38bdf8&text_color=e2e8f0&rank_icon=github" width="48%" alt="GitHub Statistics" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)"> \<img src="[https://github-stats-extended.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22d3ee&icon_color=38bdf8&text_color=e2e8f0&rank_icon=github](https://github-stats-extended.vercel.app/api?username=Atik-Hassan-Abddula\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=020617\&title_color=22d3ee\&icon_color=38bdf8\&text_color=e2e8f0\&rank_icon=github)" width="48%" alt="GitHub Statistics" /> \</a>
 
-<a href="https://github.com/Atik-Hassan-Abddula?tab=repositories" target="_blank" rel="noopener noreferrer">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22d3ee&text_color=e2e8f0" width="48%" alt="Top Languages" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula?tab=repositories](https://github.com/Atik-Hassan-Abddula?tab=repositories)"> \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22d3ee&text_color=e2e8f0](https://github-stats-extended.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=020617\&title_color=22d3ee\&text_color=e2e8f0)" width="48%" alt="Top Languages" /> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<img src="https://streak-stats.demolab.com?user=Atik-Hassan-Abddula&theme=tokyonight&hide_border=true&background=020617&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee" width="65%" alt="GitHub Streak" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)">
+\<img src="[https://streak-stats.demolab.com?user=Atik-Hassan-Abddula&theme=tokyonight&hide_border=true&background=020617&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee](https://streak-stats.demolab.com?user=Atik-Hassan-Abddula\&theme=tokyonight\&hide_border=true\&background=020617\&ring=22d3ee\&fire=38bdf8\&currStreakLabel=22d3ee)" width="65%" alt="GitHub Streak" />
+\</a>
 
-</div>
+\</div>
 
 ---
 
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+\<!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
 ## 🐍 Contribution Matrix
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="Atik Hasan GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg"
-    width="100%"
-  />
-</picture>
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)"> \<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake-dark.svg)" />   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg)" />   \<img alt="Atik Hasan GitHub Contribution Snake" src="[https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Atik-Hassan-Abddula/Atik-Hassan-Abddula/output/github-contribution-grid-snake.svg)" width="100%" /> \</picture> \</a>
 
-</div>
+\</div>
 
 ---
 
-<!-- ===================== DEVELOPER QUOTE ===================== -->
+\<!-- ===================== DEVELOPER QUOTE ===================== -->
 
 ## 💡 Developer Inspiration
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Atik-Hassan-Abddula" target="_blank" rel="noopener noreferrer">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="100%" alt="Developer Quote" />
-</a>
+\<a href="[https://github.com/Atik-Hassan-Abddula](https://github.com/Atik-Hassan-Abddula)">
+\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" width="100%" alt="Developer Quote" />
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
 ### 💻 Code With Purpose. Build With Passion.
 
 ### 🚀 Keep Learning. Keep Building. Keep Growing.
 
-</div>
+\</div>
 
 ---
 
-<!-- ===================== NEON CYBER FOOTER ===================== -->
+\<!-- ===================== NEON CYBER FOOTER ===================== -->
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:22d3ee,35:0891b2,70:0c4a6e,100:020617&section=footer&animation=fadeIn" width="100%" alt="Atik Hasan Neon Footer" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=150&color=0:22d3ee,35:0891b2,70:0c4a6e,100:020617&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=150\&color=0:22d3ee,35:0891b2,70:0c4a6e,100:020617\&section=footer\&animation=fadeIn)" width="100%" alt="Atik Hasan Footer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Let's+build+something+awesome.;See+you+in+the+next+commit+%F0%9F%9A%80" alt="Footer Animation" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Let](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=2800\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=Thanks+for+visiting+my+profile!;Let)'s+build+something+awesome.;See+you+in+the+next+commit+%F0%9F%9A%80" alt="Footer Animation" />
 
-<br/><br/>
+\<br/>\<br/>
 
 **Designed with 💙 by Atik Hasan**
 
 *Building the future, one line of code at a time.*
 
-</div>
+\</div>
