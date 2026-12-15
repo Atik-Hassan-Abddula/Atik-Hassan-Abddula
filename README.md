@@ -1,11 +1,9 @@
 # ⚡ ATIK HASAN — MERN STACK WEB DEVELOPER
 
-<!-- ================= NEON CYBER HERO ================= -->
-
 <div align="center">
 
 <a href="https://github.com/Atik-Hassan-Abddula">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,25:0c4a6e,55:0891b2,80:06b6d4,100:22d3ee&text=ATIK%20HASAN&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=MERN%20STACK%20%7C%20FULL%20STACK%20DEVELOPER&descSize=17&descColor=ffffff&descAlignY=57&animation=fadeIn" width="100%" alt="Atik Hasan Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,25:0c4a6e,55:0891b2,80:06b6d4,100:22d3ee&text=ATIK%20HASAN&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=MERN%20STACK%20%7C%20FULL%20STACK%20DEVELOPER&descSize=17&descColor=ffffff&descAlignY=57&animation=fadeIn" width="100%" alt="Atik Hasan Banner">
 </a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=22D3EE&center=true&vCenter=true&width=850&height=100&lines=Hi%2C+I'm+Atik+Hasan+%F0%9F%91%8B;MERN+Stack+Web+Developer;Full+Stack+Web+Development;MongoDB+%7C+Express.js+%7C+React+%7C+Node.js;Next.js+%7C+TypeScript+%7C+JavaScript;Always+Learning+Always+Building" alt="Typing Animation">
@@ -17,15 +15,13 @@
 <br><br>
 
 <a href="https://github.com/Atik-Hassan-Abddula">
-<img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub">
 </a>
-
 <a href="https://www.linkedin.com/in/atik-hassan-687022440/">
-<img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn">
+  <img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn">
 </a>
-
 <a href="https://atikhasan-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio">
 </a>
 
 </div>
@@ -36,12 +32,13 @@
 
 Hi! I'm **Atik Hasan**, a passionate **MERN Stack Web Developer** from Bangladesh 🇧🇩.
 
-I enjoy building modern, responsive, and interactive web applications using JavaScript technologies. I work across frontend and backend development and enjoy turning ideas into functional digital products.
+I enjoy building modern, responsive, and interactive web applications using JavaScript technologies. I work across frontend and backend development and love turning ideas into functional digital products.
 
 - 💻 Focused on MERN Stack and Full Stack Web Development.
 - ⚛️ Building modern user interfaces with React and Next.js.
 - ⚙️ Developing backend applications using Node.js and Express.js.
 - 🍃 Working with MongoDB for database management.
+- 🔐 Implementing authentication with Better Auth.
 - 🎨 Creating responsive interfaces using Tailwind CSS.
 - 🧠 Continuously improving my programming and problem-solving skills.
 - 🚀 Interested in building practical real-world applications.
@@ -55,7 +52,6 @@ To become a Professional Full Stack Software Engineer and build scalable, reliab
 **Learn. Build. Improve. Repeat.**
 
 ---
-
 
 ## 🛠️ Tech Stack & Technologies
 
@@ -117,11 +113,12 @@ MongoDB • REST API • CRUD Operations
 
 ### 🔐 Authentication & Security
 
-<img src="https://skillicons.dev/icons?i=jwt" alt="JWT Authentication">
+<img src="https://img.shields.io/badge/Better_Auth-111827?style=for-the-badge&logo=auth0&logoColor=white" alt="Better Auth">
+<img src="https://img.shields.io/badge/JWT-111827?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
 
 <br><br>
 
-Better Auth • JWT (JSON Web Token) • Authentication • Authorization
+Better Auth • JSON Web Token • Authentication • Authorization
 
 </td>
 <td align="center" width="50%">
@@ -153,7 +150,8 @@ Vercel • Netlify • Postman • API Testing
 
 ### 🧠 Development Practices
 
-<img src="https://skillicons.dev/icons?i=git,github" alt="Development Practices">
+<img src="https://img.shields.io/badge/Clean_Code-0f172a?style=for-the-badge&logo=codacy&logoColor=22d3ee" alt="Clean Code">
+<img src="https://img.shields.io/badge/Problem_Solving-0f172a?style=for-the-badge&logo=leetcode&logoColor=22d3ee" alt="Problem Solving">
 
 <br><br>
 
@@ -164,9 +162,6 @@ Clean Code • Debugging • Problem Solving • Responsive Design
 </table>
 
 </div>
-
----
-
 
 ---
 
@@ -185,7 +180,6 @@ Clean Code • Debugging • Problem Solving • Responsive Design
 **Database**
 
 </td>
-
 <td align="center" width="25%">
 
 ### ⚙️ Express.js
@@ -195,7 +189,6 @@ Clean Code • Debugging • Problem Solving • Responsive Design
 **Backend Framework**
 
 </td>
-
 <td align="center" width="25%">
 
 ### ⚛️ React
@@ -205,7 +198,6 @@ Clean Code • Debugging • Problem Solving • Responsive Design
 **Frontend Library**
 
 </td>
-
 <td align="center" width="25%">
 
 ### 🟢 Node.js
@@ -236,7 +228,7 @@ Clean Code • Debugging • Problem Solving • Responsive Design
 | ⚙️ Backend Development | Server-side logic and REST APIs |
 | 🍃 MERN Stack Development | MongoDB, Express.js, React and Node.js |
 | 🗄️ Database Development | Data management and CRUD operations |
-| 🔐 Authentication | User authentication workflows |
+| 🔐 Authentication | Better Auth and secure authentication workflows |
 | 🧩 Problem Solving | Debugging and coding logic |
 | 🚀 Project Development | Practical real-world applications |
 
@@ -247,7 +239,7 @@ Clean Code • Debugging • Problem Solving • Responsive Design
 <div align="center">
 
 <a href="https://bazar-dor-five-neon.vercel.app/">
-<img src="https://img.shields.io/badge/BAZARDOR-Online%20Market%20Price%20Tracker-0891b2?style=for-the-badge" alt="BazarDor">
+  <img src="https://img.shields.io/badge/BAZARDOR-ONLINE%20MARKET%20PRICE%20TRACKER-0891b2?style=for-the-badge" alt="BazarDor">
 </a>
 
 </div>
@@ -258,14 +250,14 @@ An online market price tracking application that helps users explore products an
 
 **Technologies:** Next.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB.
 
-[Live Demo](https://bazar-dor-five-neon.vercel.app/)
+[🌐 Live Demo](https://bazar-dor-five-neon.vercel.app/)
 
 ---
 
 <div align="center">
 
 <a href="https://book-libary-client.vercel.app/">
-<img src="https://img.shields.io/badge/BOOKNOOK-Online%20Library-0891b2?style=for-the-badge" alt="BookNook">
+  <img src="https://img.shields.io/badge/BOOKNOOK-ONLINE%20LIBRARY-0891b2?style=for-the-badge" alt="BookNook">
 </a>
 
 </div>
@@ -276,14 +268,14 @@ An online library application where users can explore books, borrow books for se
 
 **Technologies:** React, JavaScript, Node.js, Express.js, MongoDB, Tailwind CSS.
 
-[Live Demo](https://book-libary-client.vercel.app/)
+[🌐 Live Demo](https://book-libary-client.vercel.app/)
 
 ---
 
 <div align="center">
 
 <a href="https://mentor-teal-nine.vercel.app/tuitions">
-<img src="https://img.shields.io/badge/TUITION%20PLATFORM-Tuition%20Listing%20App-0891b2?style=for-the-badge" alt="Tuition Platform">
+  <img src="https://img.shields.io/badge/TUITION%20PLATFORM-TUITION%20LISTING%20APP-0891b2?style=for-the-badge" alt="Tuition Platform">
 </a>
 
 </div>
@@ -294,7 +286,7 @@ A web application for exploring and managing tuition listings with relevant tuit
 
 **Technologies:** Next.js, JavaScript, Tailwind CSS.
 
-[Live Demo](https://mentor-teal-nine.vercel.app/tuitions)
+[🌐 Live Demo](https://mentor-teal-nine.vercel.app/tuitions)
 
 ---
 
@@ -320,16 +312,18 @@ A web application for exploring and managing tuition listings with relevant tuit
 <div align="center">
 
 <a href="https://github.com/Atik-Hassan-Abddula">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-020617?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-020617?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub">
 </a>
-
 <a href="https://www.linkedin.com/in/atik-hassan-687022440/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://atikhasan-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio">
 </a>
 
-<a href="https://atikhasan-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-020617?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio">
-</a>
+<br><br>
+
+**Let's Connect, Collaborate & Build Something Amazing!**
 
 </div>
 
@@ -376,8 +370,6 @@ A web application for exploring and managing tuition listings with relevant tuit
 </div>
 
 ---
-
-<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
