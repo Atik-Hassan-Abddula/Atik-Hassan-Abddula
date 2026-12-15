@@ -264,23 +264,25 @@ A platform for listing tuition opportunities with details such as subject, class
 
 ---
 
+
 <!-- ================= GITHUB ANALYTICS ================= -->
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-stats.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github" />
+<img width="75%" src="https://github-readme-stats.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github" />
 
-<br/>
+<br/><br/>
 
-<img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=Atik-Hassan-Abddula&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Atik-Hassan-Abddula&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
-<br/>
+<br/><br/>
 
-<img width="96%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
+<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
 
 </div>
+
 
 ---
 
