@@ -1,4 +1,3 @@
-```markdown
 # ⚡ ATIK HASAN — MERN STACK WEB DEVELOPER
 
 <!-- ================= NEON CYBER HERO ================= -->
@@ -33,8 +32,6 @@
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
-
 ## 👨‍💻 About Me
 
 Hi! I'm **Atik Hasan**, a passionate **MERN Stack Web Developer** from Bangladesh 🇧🇩.
@@ -58,8 +55,6 @@ To become a Professional Full Stack Software Engineer and build scalable, reliab
 **Learn. Build. Improve. Repeat.**
 
 ---
-
-<!-- ================= TECH STACK ================= -->
 
 ## 🛠️ Tech Stack
 
@@ -117,8 +112,6 @@ Git • GitHub • VS Code • NPM
 
 ---
 
-<!-- ================= MERN STACK ================= -->
-
 ## 🔥 MERN Stack Development
 
 <div align="center">
@@ -175,8 +168,6 @@ Git • GitHub • VS Code • NPM
 
 ---
 
-<!-- ================= WHAT I DO ================= -->
-
 ## 🚀 What I Do
 
 | Area | Focus |
@@ -192,8 +183,6 @@ Git • GitHub • VS Code • NPM
 | 🚀 Project Development | Practical real-world applications |
 
 ---
-
-<!-- ================= PROJECTS ================= -->
 
 ## 💼 Featured Projects
 
@@ -251,8 +240,6 @@ A web application for exploring and managing tuition listings with relevant tuit
 
 ---
 
-<!-- ================= DEVELOPER MINDSET ================= -->
-
 ## 🧠 Developer Mindset
 
 <div align="center">
@@ -269,8 +256,6 @@ A web application for exploring and managing tuition listings with relevant tuit
 - 🤝 Stay curious and open to feedback.
 
 ---
-
-<!-- ================= CONNECT ================= -->
 
 ## 🌐 Connect With Me
 
@@ -292,8 +277,6 @@ A web application for exploring and managing tuition listings with relevant tuit
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -310,8 +293,6 @@ A web application for exploring and managing tuition listings with relevant tuit
 
 ---
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
 ## 🐍 Contribution Matrix
 
 <div align="center">
@@ -321,8 +302,6 @@ A web application for exploring and managing tuition listings with relevant tuit
 </div>
 
 ---
-
-<!-- ================= INSPIRATION ================= -->
 
 ## 💡 Developer Inspiration
 
@@ -355,4 +334,3 @@ A web application for exploring and managing tuition listings with relevant tuit
 *Building the future, one line of code at a time.*
 
 </div>
-```
