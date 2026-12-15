@@ -56,59 +56,117 @@ To become a Professional Full Stack Software Engineer and build scalable, reliab
 
 ---
 
-## 🛠️ Tech Stack
+
+## 🛠️ Tech Stack & Technologies
 
 <div align="center">
 
+<table>
+<tr>
+<td align="center" width="50%">
+
 ### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" alt="Frontend Technologies">
-
-<br>
-
-HTML5 • CSS3 • JavaScript • TypeScript • React • Next.js
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="Frontend Technologies">
 
 <br><br>
 
-### ⚙️ Backend Development
+HTML5 • CSS3 • JavaScript • TypeScript
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies">
+</td>
+<td align="center" width="50%">
 
-<br>
+### ⚛️ Core Frameworks & Libraries
 
-Node.js • Express.js • REST APIs • Server-side Development
-
-<br><br>
-
-### 🗄️ Database Technologies
-
-<img src="https://skillicons.dev/icons?i=mongodb" alt="Database Technologies">
-
-<br>
-
-MongoDB • CRUD Operations • Database Management
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express" alt="Frameworks and Libraries">
 
 <br><br>
+
+React • Next.js • Node.js • Express.js
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
 
 ### 🎨 Styling & UI
 
 <img src="https://skillicons.dev/icons?i=tailwind,bootstrap" alt="Styling Technologies">
 
-<br>
+<br><br>
 
 Tailwind CSS • Bootstrap • Responsive Design
 
+</td>
+<td align="center" width="50%">
+
+### 🗄️ Database & API
+
+<img src="https://skillicons.dev/icons?i=mongodb" alt="Database Technologies">
+
 <br><br>
 
-### 🔧 Tools & Development Environment
+MongoDB • REST API • CRUD Operations
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🔐 Authentication & Security
+
+<img src="https://skillicons.dev/icons?i=jwt" alt="JWT Authentication">
+
+<br><br>
+
+Better Auth • JWT (JSON Web Token) • Authentication • Authorization
+
+</td>
+<td align="center" width="50%">
+
+### 🔧 Tools & Version Control
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" alt="Development Tools">
 
-<br>
+<br><br>
 
 Git • GitHub • VS Code • NPM
 
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🚀 Development & Deployment
+
+<img src="https://skillicons.dev/icons?i=vercel,netlify,postman" alt="Deployment Tools">
+
+<br><br>
+
+Vercel • Netlify • Postman • API Testing
+
+</td>
+<td align="center" width="50%">
+
+### 🧠 Development Practices
+
+<img src="https://skillicons.dev/icons?i=git,github" alt="Development Practices">
+
+<br><br>
+
+Clean Code • Debugging • Problem Solving • Responsive Design
+
+</td>
+</tr>
+</table>
+
 </div>
+
+---
+
 
 ---
 
