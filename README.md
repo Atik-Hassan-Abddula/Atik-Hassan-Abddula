@@ -265,23 +265,49 @@ A platform for listing tuition opportunities with details such as subject, class
 ---
 
 
-<!-- ================= GITHUB ANALYTICS ================= -->
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<!-- =============== GITHUB CONTROL ROOM =============== -->
+
+<h2 align="center">⚡ GITHUB CONTROL ROOM</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DEVELOPER_ACTIVITY-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</p>
 
 <div align="center">
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github" />
+<!-- GITHUB PROFILE STATS -->
+
+<img width="80%" src="https://github-readme-stats.vercel.app/api?username=Atik-Hassan-Abddula&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&rank_icon=github&include_all_commits=true" />
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Atik-Hassan-Abddula&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<!-- STREAK AND TOP LANGUAGES -->
 
-<br/><br/>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Atik-Hassan-Abddula&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
+</td>
+<td width="50%" align="center">
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atik-Hassan-Abddula&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/KEEP_CODING-00D4FF?style=flat-square&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/KEEP_BUILDING-090979?style=flat-square&logo=vercel&logoColor=white"/>
 
 </div>
+
+<!-- =============== END CONTROL ROOM =============== -->
+
 
 
 ---
