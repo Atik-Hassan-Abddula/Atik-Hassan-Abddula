@@ -264,19 +264,6 @@ A platform for listing tuition opportunities with details such as subject, class
 
 ---
 
-
-
-<!-- =============== GITHUB CONTROL ROOM =============== -->
-
-<h2 align="center">⚡ GITHUB CONTROL ROOM</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DEVELOPER_ACTIVITY-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
-</p>
-
-<div align="center">
-
-
 <!-- =============== GITHUB CONTROL ROOM =============== -->
 
 <h2 align="center">⚡ GITHUB CONTROL ROOM</h2>
