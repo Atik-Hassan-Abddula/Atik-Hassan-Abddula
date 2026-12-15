@@ -9,18 +9,16 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Atik-Hassan-Abddula&label=PROFILE%20VIEWS&color=00D4FF&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Atik-Hassan-Abddula&label=PROFILE%20VIEWS&color=00D4FF&style=for-the-badge" />
 
 <br/><br/>
 
 <a href="https://github.com/Atik-Hassan-Abddula">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/atik-hasan-687022440/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="https://atikhasan-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
@@ -35,7 +33,7 @@ Hi! I'm **Atik Hasan**, a passionate MERN Stack Web Developer from Bangladesh.
 
 - 🚀 Passionate about Full-Stack Web Development.
 - 💻 Building modern, responsive, and user-friendly web applications.
-- 🌱 Continuously learning new technologies and improving my skills.
+- 🌱 Continuously learning new technologies.
 - 🔐 Working with authentication systems like Better Auth.
 - 🎯 My goal is to become a Professional Full-Stack Software Engineer.
 
@@ -47,42 +45,53 @@ Hi! I'm **Atik Hasan**, a passionate MERN Stack Web Developer from Bangladesh.
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
 
 ### 🎨 Styling & UI
 
-<img src="https://skillicons.dev/icons?i=tailwind,bootstrap" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 
 ### 🗄️ Database & API
 
-<img src="https://skillicons.dev/icons?i=mongodb" />
-
-<img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/CRUD-Operations-00A98F?style=for-the-badge" />
 
 ### 🔐 Authentication & Security
 
-<img src="https://img.shields.io/badge/Better%20Auth-Authentication-635BFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/JWT-JSON%20Web%20Tokens-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/Better_Auth-Authentication-635BFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/JWT-JSON_Web_Tokens-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 
 ### 🔧 Tools & Version Control
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
 
 ### 🚀 Development & Deployment
 
-<img src="https://skillicons.dev/icons?i=vercel,netlify,postman" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 
 ### 🧠 Development Practices
 
-<img src="https://img.shields.io/badge/Clean%20Code-239120?style=for-the-badge&logo=codereview&logoColor=white" />
-<img src="https://img.shields.io/badge/Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+<img src="https://img.shields.io/badge/Clean_Code-239120?style=for-the-badge&logo=codereview&logoColor=white" />
+<img src="https://img.shields.io/badge/Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
 <img src="https://img.shields.io/badge/Debugging-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/Responsive%20Design-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Responsive_Design-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
 </div>
 
@@ -115,42 +124,42 @@ Hi! I'm **Atik Hasan**, a passionate MERN Stack Web Developer from Bangladesh.
 
 ## 💼 Featured Projects
 
-### 1. 🛒 BazarDor — Online Market Price Tracking
+### 🛒 BazarDor — Online Market Price Tracking
 
 An online platform to track product prices and compare current and previous market prices.
 
 **Technologies:** Next.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB.
 
 <a href="https://bazar-dor-five-neon.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
-### 2. 📚 BookNook — Online Library Management
+### 📚 BookNook — Online Library Management
 
 An online library platform where users can explore books, borrow books for selected periods, and manage borrowed books.
 
 **Technologies:** React, JavaScript, Node.js, Express.js, MongoDB, Tailwind CSS.
 
 <a href="https://book-libary-client.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <a href="https://github.com/Atik-Hassan-Abddula/book-libary-client">
-<img src="https://img.shields.io/badge/Client%20Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Client_Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://github.com/Atik-Hassan-Abddula/book-libary-server">
-<img src="https://img.shields.io/badge/Server%20Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Server_Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-### 3. 🎓 Tuition Listing Platform
+### 🎓 Tuition Listing Platform
 
-A platform for exploring and listing tuition opportunities with relevant details such as subject, class, location, schedule, and fee.
+A platform for exploring and listing tuition opportunities with details such as subject, class, location, schedule, and fee.
 
 **Technologies:** Next.js, JavaScript, Tailwind CSS.
 
 <a href="https://mentor-teal-nine.vercel.app/tuitions">
-<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Live_Demo-Visit_Project-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 ---
